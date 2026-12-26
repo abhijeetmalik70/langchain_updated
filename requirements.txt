@@ -6,3 +6,4 @@ langchain_core
 langchain-huggingface
 langchain-groq
 langchain-google_genai
+langchain-ollama
