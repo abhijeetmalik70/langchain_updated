@@ -1,0 +1,185 @@
+{
+  "name": "pure_eval",
+  "version": "0.2.4",
+  "build": "py311hca03da5_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "pure_eval-0.2.4-py311hca03da5_0.conda",
+  "md5": "95a3f9f75fe52801909f502df95dd9ed",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/pure_eval-0.2.4-py311hca03da5_0.conda",
+  "sha256": "98714cc4c5efec616f50659d2f52c34dd80b0873180120cf8671f21ddbf589e8",
+  "depends": [
+    "python >=3.11,<3.12.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1791208543000,
+  "size": 36557,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/abhijeetmalik/miniconda3/pkgs/pure_eval-0.2.4-py311hca03da5_0.conda",
+  "extracted_package_dir": "/Users/abhijeetmalik/miniconda3/pkgs/pure_eval-0.2.4-py311hca03da5_0",
+  "files": [
+    "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/METADATA",
+    "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/RECORD",
+    "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/WHEEL",
+    "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/licenses/LICENSE.txt",
+    "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/pure_eval/__init__.py",
+    "lib/python3.11/site-packages/pure_eval/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/pure_eval/__pycache__/core.cpython-311.pyc",
+    "lib/python3.11/site-packages/pure_eval/__pycache__/my_getattr_static.cpython-311.pyc",
+    "lib/python3.11/site-packages/pure_eval/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/pure_eval/__pycache__/version.cpython-311.pyc",
+    "lib/python3.11/site-packages/pure_eval/core.py",
+    "lib/python3.11/site-packages/pure_eval/my_getattr_static.py",
+    "lib/python3.11/site-packages/pure_eval/py.typed",
+    "lib/python3.11/site-packages/pure_eval/utils.py",
+    "lib/python3.11/site-packages/pure_eval/version.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "4fe70f69411b9963d7275084210743afa819c2350899a29150bc43b1abf105d0",
+        "size_in_bytes": 6351,
+        "sha256_in_prefix": "4fe70f69411b9963d7275084210743afa819c2350899a29150bc43b1abf105d0"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "b2b6d99f428c0273ad2b7327928747a1061a647e5e6032f173d9d0a5c70f6f1f",
+        "size_in_bytes": 1410,
+        "sha256_in_prefix": "b2b6d99f428c0273ad2b7327928747a1061a647e5e6032f173d9d0a5c70f6f1f"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "2b6eb4118ce7cd7b09601406aa623c553c4476265836f0d9c16f5c061f7efcc0",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "2b6eb4118ce7cd7b09601406aa623c553c4476265836f0d9c16f5c061f7efcc0"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "4b0913f34b5be5de52b5204f9686023cbb5ee3695031b26458ab34a43e6103f6",
+        "size_in_bytes": 84,
+        "sha256_in_prefix": "4b0913f34b5be5de52b5204f9686023cbb5ee3695031b26458ab34a43e6103f6"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "a476a2cb0ef4c41450340a577a28b91ac4c7f669136b2ee148047fabd5fc4181",
+        "size_in_bytes": 1066,
+        "sha256_in_prefix": "a476a2cb0ef4c41450340a577a28b91ac4c7f669136b2ee148047fabd5fc4181"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval-0.2.4.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "6a3db8bf3c37c1cdd7b0bdd0d2c1e27485fa37b4da562103af547f47841b823a",
+        "size_in_bytes": 10,
+        "sha256_in_prefix": "6a3db8bf3c37c1cdd7b0bdd0d2c1e27485fa37b4da562103af547f47841b823a"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0e91487e2c28901bb3e7e2fc3fe83f8fb86b91b85b160fcf47a17ded41600391",
+        "size_in_bytes": 434,
+        "sha256_in_prefix": "0e91487e2c28901bb3e7e2fc3fe83f8fb86b91b85b160fcf47a17ded41600391"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a056cf511a1d35fd80f2d89d000823adf28db31bf7172eb7b12bc68dff0ae2ce",
+        "size_in_bytes": 613,
+        "sha256_in_prefix": "a056cf511a1d35fd80f2d89d000823adf28db31bf7172eb7b12bc68dff0ae2ce"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/__pycache__/core.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "16c89e3d7cc26a43fc3e690a60e5e47aa12b4c87c00b0c125d41bdda2d0ee539",
+        "size_in_bytes": 23679,
+        "sha256_in_prefix": "16c89e3d7cc26a43fc3e690a60e5e47aa12b4c87c00b0c125d41bdda2d0ee539"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/__pycache__/my_getattr_static.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "26ef71765ec078b0d322206efe26fb2cf7f92d9a956fb0b0ff2db6809be530c6",
+        "size_in_bytes": 6182,
+        "sha256_in_prefix": "26ef71765ec078b0d322206efe26fb2cf7f92d9a956fb0b0ff2db6809be530c6"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4794feaefaafcdef9e2d0a9f3095dcd62bec61ac4009a49a023af2bed07562a8",
+        "size_in_bytes": 9296,
+        "sha256_in_prefix": "4794feaefaafcdef9e2d0a9f3095dcd62bec61ac4009a49a023af2bed07562a8"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/__pycache__/version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6c0e248d296e7c97a6d4d5308235fea8c6b668c6284ba8a0216bd6a689a9ecb9",
+        "size_in_bytes": 178,
+        "sha256_in_prefix": "6c0e248d296e7c97a6d4d5308235fea8c6b668c6284ba8a0216bd6a689a9ecb9"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/core.py",
+        "path_type": "hardlink",
+        "sha256": "6f1b215a0855c026b07557eb35d5cba878f950ea5a3f3d5a0240744f7c61ff74",
+        "size_in_bytes": 15309,
+        "sha256_in_prefix": "6f1b215a0855c026b07557eb35d5cba878f950ea5a3f3d5a0240744f7c61ff74"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/my_getattr_static.py",
+        "path_type": "hardlink",
+        "sha256": "77e71dd3b32d4991471c10457ac30abcf1c744dd88edd206437a9a313072cb02",
+        "size_in_bytes": 4210,
+        "sha256_in_prefix": "77e71dd3b32d4991471c10457ac30abcf1c744dd88edd206437a9a313072cb02"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/py.typed",
+        "path_type": "hardlink",
+        "sha256": "c37c58268ef5cc0ee90e717ae71afabbc14bf20bc9ec674028c2522eebf620f5",
+        "size_in_bytes": 68,
+        "sha256_in_prefix": "c37c58268ef5cc0ee90e717ae71afabbc14bf20bc9ec674028c2522eebf620f5"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/utils.py",
+        "path_type": "hardlink",
+        "sha256": "b0f667d0f022476e3f6e28ec695b67bfb199293d9ac6ff3aac56f7706841ff96",
+        "size_in_bytes": 4612,
+        "sha256_in_prefix": "b0f667d0f022476e3f6e28ec695b67bfb199293d9ac6ff3aac56f7706841ff96"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/pure_eval/version.py",
+        "path_type": "hardlink",
+        "sha256": "a9fb0f286497e186d3909fe6be0e247c017ad12c743a5efb2928a7262969915c",
+        "size_in_bytes": 21,
+        "sha256_in_prefix": "a9fb0f286497e186d3909fe6be0e247c017ad12c743a5efb2928a7262969915c"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/abhijeetmalik/miniconda3/pkgs/pure_eval-0.2.4-py311hca03da5_0",
+    "type": 1
+  }
+}

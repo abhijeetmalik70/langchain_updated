@@ -1,0 +1,8 @@
+python-dotenv
+langchain 
+langchain-openai
+langchain_community 
+langchain_core 
+langchain-huggingface
+langchain-groq
+langchain-google_genai

@@ -1,0 +1,204 @@
+{
+  "name": "stack_data",
+  "version": "0.6.3",
+  "build": "py311hca03da5_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "stack_data-0.6.3-py311hca03da5_1.conda",
+  "md5": "c7c65dacfd8b89f31fc58952a59a2ef6",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/stack_data-0.6.3-py311hca03da5_1.conda",
+  "sha256": "d7c58caf37aaf69b3fd3dcf77a8697e282f54347e86b402993bc61dbc6552f00",
+  "depends": [
+    "asttokens >=2.1.0",
+    "executing >=1.2.0",
+    "pure_eval",
+    "python >=3.11,<3.12.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1793366298000,
+  "size": 68130,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/Users/abhijeetmalik/miniconda3/pkgs/stack_data-0.6.3-py311hca03da5_1.conda",
+  "extracted_package_dir": "/Users/abhijeetmalik/miniconda3/pkgs/stack_data-0.6.3-py311hca03da5_1",
+  "files": [
+    "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/METADATA",
+    "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/RECORD",
+    "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/WHEEL",
+    "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/licenses/LICENSE.txt",
+    "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/stack_data/__init__.py",
+    "lib/python3.11/site-packages/stack_data/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/stack_data/__pycache__/core.cpython-311.pyc",
+    "lib/python3.11/site-packages/stack_data/__pycache__/formatting.cpython-311.pyc",
+    "lib/python3.11/site-packages/stack_data/__pycache__/serializing.cpython-311.pyc",
+    "lib/python3.11/site-packages/stack_data/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/stack_data/__pycache__/version.cpython-311.pyc",
+    "lib/python3.11/site-packages/stack_data/core.py",
+    "lib/python3.11/site-packages/stack_data/formatting.py",
+    "lib/python3.11/site-packages/stack_data/py.typed",
+    "lib/python3.11/site-packages/stack_data/serializing.py",
+    "lib/python3.11/site-packages/stack_data/utils.py",
+    "lib/python3.11/site-packages/stack_data/version.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "c094b033bcd10c46c2c0318ec9ddd03616af80e0c67eeb66681d8db747a150e5",
+        "size_in_bytes": 18455,
+        "sha256_in_prefix": "c094b033bcd10c46c2c0318ec9ddd03616af80e0c67eeb66681d8db747a150e5"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "53d9ff7689ae16dfaaf22184cbf2497b3ffaa251b769dffedb22d5b1e2a88bfb",
+        "size_in_bytes": 1553,
+        "sha256_in_prefix": "53d9ff7689ae16dfaaf22184cbf2497b3ffaa251b769dffedb22d5b1e2a88bfb"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "23c9af2b0896e22bef461f8622d0cf77dc5f479cae09229b41cc0f45cd5974db",
+        "size_in_bytes": 85,
+        "sha256_in_prefix": "23c9af2b0896e22bef461f8622d0cf77dc5f479cae09229b41cc0f45cd5974db"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "a476a2cb0ef4c41450340a577a28b91ac4c7f669136b2ee148047fabd5fc4181",
+        "size_in_bytes": 1066,
+        "sha256_in_prefix": "a476a2cb0ef4c41450340a577a28b91ac4c7f669136b2ee148047fabd5fc4181"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data-0.6.3.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "21aacf058618f5e7c99008149eeca43143f39d047e79b590618b1072a606c42a",
+        "size_in_bytes": 11,
+        "sha256_in_prefix": "21aacf058618f5e7c99008149eeca43143f39d047e79b590618b1072a606c42a"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "a02d0f23f72687a4767af1c52e05056eb31912017f62f0a1ea91d76cfba83d2c",
+        "size_in_bytes": 419,
+        "sha256_in_prefix": "a02d0f23f72687a4767af1c52e05056eb31912017f62f0a1ea91d76cfba83d2c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0073f2804e009c8fc425d7db9d03a4e5f14bc0f2ce23ca5acb2470c91a3620c9",
+        "size_in_bytes": 928,
+        "sha256_in_prefix": "0073f2804e009c8fc425d7db9d03a4e5f14bc0f2ce23ca5acb2470c91a3620c9"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/__pycache__/core.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c5e0c4a96e6b57435690eaf270a5e1d925b6be62abeec5531680521d69eddfc7",
+        "size_in_bytes": 49684,
+        "sha256_in_prefix": "c5e0c4a96e6b57435690eaf270a5e1d925b6be62abeec5531680521d69eddfc7"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/__pycache__/formatting.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "59b6144750fb1b3ca05dcdc44d01d7669d2d9e05856f09558e872f1b36dafa53",
+        "size_in_bytes": 12038,
+        "sha256_in_prefix": "59b6144750fb1b3ca05dcdc44d01d7669d2d9e05856f09558e872f1b36dafa53"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/__pycache__/serializing.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "46bddc80209b7ec1d60746f5d9401402d30368e6a7081bb1d0ef7f598a99deaa",
+        "size_in_bytes": 10275,
+        "sha256_in_prefix": "46bddc80209b7ec1d60746f5d9401402d30368e6a7081bb1d0ef7f598a99deaa"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3318c0ad2c9ac5ab080a15bd172ef96e268399a7f00d2840e0648b3607ecc994",
+        "size_in_bytes": 11633,
+        "sha256_in_prefix": "3318c0ad2c9ac5ab080a15bd172ef96e268399a7f00d2840e0648b3607ecc994"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/__pycache__/version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "41e842e028d97bd8556eb0528d52a90e2ac667fb3e1592039e275dc886eb9d6c",
+        "size_in_bytes": 179,
+        "sha256_in_prefix": "41e842e028d97bd8556eb0528d52a90e2ac667fb3e1592039e275dc886eb9d6c"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/core.py",
+        "path_type": "hardlink",
+        "sha256": "12bf047de33bb1c3489791baa6645219a26ca59bc7c8c18b81def4a970e7065e",
+        "size_in_bytes": 33355,
+        "sha256_in_prefix": "12bf047de33bb1c3489791baa6645219a26ca59bc7c8c18b81def4a970e7065e"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/formatting.py",
+        "path_type": "hardlink",
+        "sha256": "74889ac38ec7e0f2ec5d946c782d231278a3e5116cf7c940aa5f2bec35784a5d",
+        "size_in_bytes": 8508,
+        "sha256_in_prefix": "74889ac38ec7e0f2ec5d946c782d231278a3e5116cf7c940aa5f2bec35784a5d"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e64f0169cbc512f44e3433509ba153b23e43c13f293199f20a4ec520770b92ff",
+        "size_in_bytes": 73,
+        "sha256_in_prefix": "e64f0169cbc512f44e3433509ba153b23e43c13f293199f20a4ec520770b92ff"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/serializing.py",
+        "path_type": "hardlink",
+        "sha256": "b402695ca71838019d03ed24f10026257673713d9428999e1c2002fde672b4ed",
+        "size_in_bytes": 6468,
+        "sha256_in_prefix": "b402695ca71838019d03ed24f10026257673713d9428999e1c2002fde672b4ed"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/utils.py",
+        "path_type": "hardlink",
+        "sha256": "9c7939cddde3cff96db3a9dfff19a66d529320ce5cc112bae458a95f75fe8323",
+        "size_in_bytes": 5898,
+        "sha256_in_prefix": "9c7939cddde3cff96db3a9dfff19a66d529320ce5cc112bae458a95f75fe8323"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/stack_data/version.py",
+        "path_type": "hardlink",
+        "sha256": "d08097f0f792996a223f220456233145892f0a3404d4abd03c9a7da39d8a463c",
+        "size_in_bytes": 22,
+        "sha256_in_prefix": "d08097f0f792996a223f220456233145892f0a3404d4abd03c9a7da39d8a463c"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/abhijeetmalik/miniconda3/pkgs/stack_data-0.6.3-py311hca03da5_1",
+    "type": 1
+  }
+}
