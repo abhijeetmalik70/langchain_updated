@@ -7,3 +7,5 @@ langchain-huggingface
 langchain-groq
 langchain-google_genai
 langchain-ollama
+langchain-chroma
+langchain-tavily
