@@ -9,3 +9,4 @@ langchain-google_genai
 langchain-ollama
 langchain-chroma
 langchain-tavily
+langchain-magic-hour
